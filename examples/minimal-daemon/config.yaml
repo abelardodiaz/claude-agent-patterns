@@ -1,0 +1,19 @@
+# Configuracion del daemon minimo
+
+watch:
+  path: inbox
+  extensions: [".task"]
+
+anti_recursion:
+  provenance_id: my-daemon
+  cooldown_seconds: 10
+  self_authored_window_seconds: 60
+  max_events_per_minute: 20
+
+jobs:
+  max_attempts: 3
+  timeout_seconds: 120
+  poll_interval: 2.0
+
+logging:
+  level: INFO
